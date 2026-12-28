@@ -30,3 +30,11 @@ Python y JavaScript, análisis de datos, aprendizaje automático, evaluación de
 ## Autoría y confidencialidad
 
 Los proyectos originales corresponden a sus equipos. Este repositorio público contiene solamente una descripción profesional; no redistribuye entregas originales, datos personales o de salud, correos, notas, rúbricas, capturas con identificadores ni bases institucionales. Se documentan seis casos identificados de forma verificable, sin pretender que constituyan el inventario completo.
+
+## DengueCast: código original del equipo
+
+- [Repositorio original del equipo: código, modelos, servidor y pruebas](https://github.com/rau2022/denguecast).
+- [Interfaz Netlify, versión referenciada por el repositorio original](https://github.com/xLorenz29/DengueCast/tree/fccf32c8a51f3dd3c80d317a9aab31a2df11bccf).
+- [Reconocimiento oficial del proyecto ganador: Samsung Innovation Campus 2026](https://news.samsung.com/pe/33-universitarios-se-graduan-en-big-data-e-inteligencia-artificial-generativa-con-samsung-innovation-campus-2026).
+
+Son enlaces a fuentes de sus autores, no código propio atribuido al docente. No se ha localizado una licencia que autorice redistribuir esos repositorios; tampoco se ha cotejado una copia docente con la versión original. El proyecto se mantiene como referencia académica, no como producto clínico desplegado ni alerta epidemiológica vigente.
